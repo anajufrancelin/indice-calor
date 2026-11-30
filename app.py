@@ -4,6 +4,7 @@ import os
 from flask import Flask, jsonify, render_template_string, request
 
 app = Flask(__name__)
+app.json.ensure_ascii = False  # mostra acentos normalmente no JSON
 
 
 def c_para_f(c):
